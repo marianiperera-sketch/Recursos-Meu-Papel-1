@@ -1,0 +1,3113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Meu Papel | Cursos e Recursos Terapêuticos</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    href="https://fonts.cdnfonts.com/css/thick-jungle"
+    rel="stylesheet"
+  />
+
+  <!-- Icons (WhatsApp) -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+
+  <style>
+    :root {
+    --bg-main: #fdf7ff;
+    --primary: #ff6fa7;
+    --primary-dark: #e3558e;
+    --secondary: #4fd1c5;
+    --yellow: #ffd66b;
+    --mint: #7ae1b8;
+    --lilac: #b19cff;
+    --text-main: #2f3555;
+    --text-soft: #5a6285;
+    --card-bg: #ffff;
+    --shadow-soft: 0 18px 45px rgba(41, 51, 125, 0.12);
+    --radius-lg: 24px;
+    --radius-md: 18px;
+    --radius-pill: 999px;
+    }
+
+    * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    }
+
+    html {
+    scroll-behavior: smooth;
+    }
+
+    body {
+    font-family: "Montserrat", system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+    background: radial-gradient(circle at top left, #fff0fb 0, #fdf7ff 45%, #f5fbff 100%);
+    color: var(--text-main);
+    line-height: 1.6;
+    }
+
+    a {
+    text-decoration: none;
+    color: inherit;
+    }
+
+    img {
+    max-width: 100%;
+    display: block;
+    }
+
+    .container {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+    }
+
+    /* HEADER */
+
+    header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    backdrop-filter: blur(16px);
+    background: rgba(253, 247, 255, 0.85);
+    border-bottom: 1px solid rgba(177, 156, 255, 0.25);
+    }
+
+    .nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.9rem 0;
+    }
+
+    .logo-area {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    cursor: pointer;
+    }
+
+    .logo-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 18px;
+    background: conic-gradient(
+    from 180deg,
+    #ffd66b,
+    #ff9fb0,
+    #b19cff,
+    #4fd1c5,
+    #ffd66b
+    );
+    box-shadow: 0 8px 22px rgba(255, 159, 176, 0.45);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    }
+
+    .logo-icon::after {
+    content: "";
+    position: absolute;
+    inset: 4px;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.8);
+    }
+
+    .logo-icon span {
+    position: relative;
+    font-family: "Baloo 2", cursive;
+    font-weight: 700;
+    font-size: 1.35rem;
+    color: #ff6fa7;
+    }
+
+    .logo-text {
+    display: flex;
+    flex-direction: column;
+    }
+
+    .logo-text-title {
+    font-family: "Baloo 2", cursive;
+    font-size: 1.3rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    color: var(--text-main);
+    }
+
+    .logo-text-sub {
+    font-size: 0.8rem;
+    color: var(--text-soft);
+    }
+
+    .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 1.75rem;
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--text-soft);
+    }
+
+    .nav-links a {
+    position: relative;
+    padding-bottom: 0.1rem;
+    cursor: pointer;
+    }
+
+    .nav-links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    border-radius: 999px;
+    background: linear-gradient(90deg, var(--primary), var(--secondary));
+    transition: width 0.2s ease-out;
+    }
+
+    .nav-links a:hover::after {
+    width: 100%;
+    }
+
+    .nav-cta {
+    padding: 0.55rem 1.35rem;
+    border-radius: var(--radius-pill);
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    color: #ffff;
+    font-weight: 600;
+    font-size: 0.9rem;
+    box-shadow: 0 10px 24px rgba(255, 111, 167, 0.35);
+    transition: transform 0.15s ease-out, box-shadow 0.15s ease-out;
+    white-space: nowrap;
+    }
+
+    .nav-cta:hover {
+    transform: translateY(-1px) scale(1.02);
+    box-shadow: 0 14px 30px rgba(255, 111, 167, 0.45);
+    }
+
+    .cart-icon {
+    position: relative;
+    font-size: 1.3rem;
+    cursor: pointer;
+    color: var(--text-main);
+    transition: color 0.2s;
+    }
+
+    .cart-icon:hover {
+    color: var(--primary);
+    }
+
+    .cart-badge {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background: var(--primary);
+    color: white;
+    border-radius: 50%;
+    width: 18px;
+    height: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.7rem;
+    font-weight: 700;
+    }
+
+    .nav-toggle {
+    display: none;
+    font-size: 1.3rem;
+    cursor: pointer;
+    color: var(--text-main);
+    }
+
+    .nav-mobile {
+    display: none;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding-bottom: 0.9rem;
+    }
+
+    .nav-mobile a {
+    padding: 0.5rem 0.25rem;
+    font-size: 0.95rem;
+    font-weight: 500;
+    }
+
+    .nav-mobile .nav-cta {
+    text-align: center;
+    width: 100%;
+    margin-top: 0.3rem;
+    }
+
+    /* PÁGINAS */
+    .page {
+    display: none;
+    }
+
+    .page.active {
+    display: block;
+    }
+
+    /* HERO */
+
+    .hero {
+    padding: 3.5rem 0 4.5rem;
+    position: relative;
+    overflow: hidden;
+    }
+
+    .hero-content {
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto;
+    }
+
+    .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.15rem 0.15rem 0.15rem 0.35rem;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid rgba(177, 156, 255, 0.35);
+    box-shadow: 0 10px 25px rgba(177, 156, 255, 0.18);
+    margin-bottom: 1.1rem;
+    font-size: 0.8rem;
+    color: var(--text-soft);
+    }
+
+    .hero-badge span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 18px;
+    height: 18px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #ffd66b, #ff9fb0);
+    color: #3c2a59;
+    font-weight: 700;
+    font-size: 0.75rem;
+    }
+
+    .hero-title {
+    font-family: "Thick Jungle", "Baloo 2", cursive;
+    font-size: 2.5rem;
+    line-height: 1.1;
+    color: var(--text-main);
+    margin-bottom: 1rem;
+    text-align: center;
+    }
+
+    .hero-title span.highlight {
+    background: linear-gradient(120deg, var(--primary), var(--secondary));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    }
+
+    .hero-subtitle {
+    font-size: 0.98rem;
+    color: var(--text-soft);
+    max-width: 700px;
+    margin: 0 auto 1.7rem;
+    text-align: justify;
+    }
+
+    .hero-cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.9rem;
+    margin-bottom: 1.7rem;
+    justify-content: center;
+    }
+
+    .btn-primary {
+    padding: 0.85rem 1.6rem;
+    border-radius: var(--radius-pill);
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    color: #ffff;
+    font-weight: 600;
+    font-size: 0.98rem;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    box-shadow: 0 17px 38px rgba(255, 111, 167, 0.4);
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    transition: transform 0.15s ease-out, box-shadow 0.15s ease-out;
+    }
+
+    .btn-primary:hover {
+    transform: translateY(-1px) scale(1.01);
+    box-shadow: 0 20px 45px rgba(255, 111, 167, 0.5);
+    }
+
+    .btn-ghost {
+    padding: 0.85rem 1.4rem;
+    border-radius: var(--radius-pill);
+    border: 1px solid rgba(79, 209, 197, 0.5);
+    background: rgba(255, 255, 255, 0.85);
+    color: var(--secondary);
+    font-weight: 600;
+    font-size: 0.95rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(79, 209, 197, 0.2);
+    transition: transform 0.15s ease-out, box-shadow 0.15s ease-out,
+    background-color 0.15s ease-out;
+    }
+
+    .btn-ghost:hover {
+    transform: translateY(-1px);
+    background: #f1fffd;
+    box-shadow: 0 11px 22px rgba(79, 209, 197, 0.32);
+    }
+
+    .hero-badges {
+    display: grid;
+    gap: 0.8rem;
+    max-width: 700px;
+    margin: 0 auto;
+    }
+
+    .hero-badge-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    padding: 0.55rem 0.85rem;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px dashed rgba(177, 156, 255, 0.4);
+    font-size: 0.85rem;
+    color: var(--text-soft);
+    }
+
+    .hero-badge-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 999px;
+    background: var(--yellow);
+    box-shadow: 0 0 0 4px rgba(255, 214, 107, 0.4);
+    flex-shrink: 0;
+    }
+
+    .hero-badge-item:nth-child(2) .hero-badge-dot {
+    background: var(--secondary);
+    box-shadow: 0 0 0 4px rgba(79, 209, 197, 0.4);
+    }
+
+    .hero-badge-item:nth-child(3) .hero-badge-dot {
+    background: var(--lilac);
+    box-shadow: 0 0 0 4px rgba(177, 156, 255, 0.4);
+    }
+
+    .hero-badge-item:nth-child(4) .hero-badge-dot {
+    background: var(--primary);
+    box-shadow: 0 0 0 4px rgba(255, 111, 167, 0.4);
+    }
+
+    /* CTA FIXO NO INÍCIO */
+    .cta-hero-card {
+    max-width: 400px;
+    margin: 2rem auto 0;
+    border-radius: var(--radius-lg);
+    padding: 1.3rem 1.2rem 1.4rem;
+    background: linear-gradient(150deg, #ffff, #ffe8f3);
+    box-shadow: 0 20px 50px rgba(41, 51, 125, 0.2);
+    }
+
+    .cta-hero-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.3rem 0.8rem;
+    border-radius: var(--radius-pill);
+    background: rgba(255, 255, 255, 0.9);
+    font-size: 0.75rem;
+    color: var(--text-soft);
+    margin-bottom: 0.75rem;
+    }
+
+    .cta-hero-tag-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 999px;
+    background: var(--secondary);
+    }
+
+    .cta-hero-title {
+    font-family: "Baloo 2", cursive;
+    font-size: 1.2rem;
+    margin-bottom: 0.35rem;
+    }
+
+    .cta-hero-sub {
+    font-size: 0.8rem;
+    color: var(--text-soft);
+    margin-bottom: 0.9rem;
+    }
+
+    .cta-hero-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.6rem;
+    margin-bottom: 0.8rem;
+    }
+
+    .cta-hero-item {
+    border-radius: var(--radius-md);
+    padding: 0.6rem 0.65rem;
+    background: rgba(255, 255, 255, 0.92);
+    font-size: 0.75rem;
+    color: var(--text-soft);
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
+    }
+
+    .cta-hero-item strong {
+    font-size: 0.78rem;
+    color: var(--text-main);
+    }
+
+    .cta-hero-progress {
+    border-radius: var(--radius-md);
+    background: rgba(255, 255, 255, 0.9);
+    padding: 0.55rem 0.65rem;
+    font-size: 0.75rem;
+    color: var(--text-soft);
+    }
+
+    .cta-hero-progress-bar {
+    width: 100%;
+    height: 6px;
+    border-radius: 999px;
+    background: #f2eafb;
+    overflow: hidden;
+    margin-top: 0.35rem;
+    }
+
+    .cta-hero-progress-fill {
+    width: 78%;
+    height: 100%;
+    border-radius: inherit;
+    background: linear-gradient(90deg, var(--primary), var(--secondary));
+    }
+
+    /* SEÇÃO POR QUE ESCOLHER (benefícios) */
+
+    section {
+    padding: 2.75rem 0;
+    }
+
+    .section-header {
+    text-align: center;
+    margin-bottom: 1.8rem;
+    }
+
+    .section-eyebrow {
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    font-size: 0.78rem;
+    color: var(--secondary);
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+    }
+
+    .section-title {
+    font-family: "Baloo 2", cursive;
+    font-size: 1.6rem;
+    margin-bottom: 0.4rem;
+    }
+
+    .section-subtitle {
+    font-size: 0.95rem;
+    color: var(--text-soft);
+    max-width: 32rem;
+    margin: 0 auto;
+    }
+
+    .benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.3rem;
+    margin-top: 1.8rem;
+    }
+
+    .benefit-card {
+    border-radius: var(--radius-lg);
+    padding: 1.1rem 1.1rem 1.25rem;
+    background: rgba(255, 255, 255, 0.96);
+    box-shadow: 0 14px 35px rgba(41, 51, 125, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    }
+
+    .benefit-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+    margin-bottom: 0.2rem;
+    }
+
+    .benefit-title {
+    font-weight: 600;
+    font-size: 0.98rem;
+    }
+
+    .benefit-text {
+    font-size: 0.88rem;
+    color: var(--text-soft);
+    }
+
+    .benefit-card:nth-child(1) .benefit-icon {
+    background: rgba(255, 214, 107, 0.25);
+    }
+
+    .benefit-card:nth-child(2) .benefit-icon {
+    background: rgba(255, 159, 176, 0.23);
+    }
+
+    .benefit-card:nth-child(3) .benefit-icon {
+    background: rgba(79, 209, 197, 0.2);
+    }
+
+    /* PRODUTOS */
+
+    .products-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.4rem;
+    margin-top: 2rem;
+    }
+
+    .product-card {
+    border-radius: var(--radius-lg);
+    background: var(--card-bg);
+    box-shadow: 0 18px 40px rgba(41, 51, 125, 0.11);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 22px 50px rgba(41, 51, 125, 0.18);
+    }
+
+    .product-img-wrap {
+    position: relative;
+    overflow: hidden;
+    height: 180px;
+    }
+
+    .product-img-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease-out;
+    }
+
+    .product-tag {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    padding: 0.35rem 0.75rem;
+    border-radius: 999px;
+    background: rgba(0, 0, 0, 0.6);
+    color: #fffbe6;
+    font-size: 0.78rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    }
+
+    .product-tag span {
+    font-size: 0.85rem;
+    }
+
+    .product-body {
+    padding: 1rem 1rem 1.1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    flex: 1;
+    }
+
+    .product-title {
+    font-weight: 600;
+    font-size: 1rem;
+    }
+
+    .product-desc {
+    font-size: 0.86rem;
+    color: var(--text-soft);
+    }
+
+    .product-meta {
+    font-size: 0.8rem;
+    color: var(--text-soft);
+    background: #f7f3ff;
+    padding: 0.35rem 0.6rem;
+    border-radius: 999px;
+    display: inline-flex;
+    gap: 0.3rem;
+    align-items: center;
+    margin-top: 0.3rem;
+    }
+
+    .product-benefits {
+    margin-top: 0.5rem;
+    font-size: 0.83rem;
+    color: var(--text-soft);
+    }
+
+    .product-benefits ul {
+    list-style: none;
+    margin-top: 0.3rem;
+    display: grid;
+    gap: 0.2rem;
+    }
+
+    .product-benefits li::before {
+    content: "✓";
+    color: var(--secondary);
+    margin-right: 0.35rem;
+    font-weight: 700;
+    }
+
+    .product-footer {
+    margin-top: 0.7rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.7rem;
+    }
+
+    .product-price-area {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    }
+
+    .product-price {
+    font-weight: 700;
+    font-size: 1.05rem;
+    color: var(--primary-dark);
+    }
+
+    .product-installment {
+    font-size: 0.72rem;
+    color: #22c55e;
+    font-weight: 600;
+    }
+
+    .product-cta {
+    padding: 0.55rem 0.95rem;
+    border-radius: var(--radius-pill);
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    color: #ffff;
+    font-size: 0.85rem;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 10px 26px rgba(255, 111, 167, 0.35);
+    transition: transform 0.15s ease-out, box-shadow 0.15s ease-out;
+    white-space: nowrap;
+    }
+
+    .product-cta:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 14px 32px rgba(255, 111, 167, 0.45);
+    }
+
+    .product-card:hover img {
+    transform: scale(1.06);
+    }
+
+    /* CTA FINAL */
+
+    .cta-final {
+    margin-top: 2.4rem;
+    border-radius: 26px;
+    background: linear-gradient(120deg, #ffe8f3, #f2fffd);
+    padding: 1.7rem 1.5rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.3rem;
+    box-shadow: 0 18px 45px rgba(41, 51, 125, 0.12);
+    }
+
+    .cta-final h3 {
+    font-family: "Baloo 2", cursive;
+    font-size: 1.35rem;
+    margin-bottom: 0.3rem;
+    }
+
+    .cta-final p {
+    font-size: 0.9rem;
+    color: var(--text-soft);
+    max-width: 24rem;
+    }
+
+    /* SOBRE */
+
+    .about-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+    align-items: flex-start;
+    margin-top: 2rem;
+    }
+
+    .about-text p {
+    font-size: 0.95rem;
+    color: var(--text-soft);
+    margin-bottom: 1rem;
+    }
+
+    .about-cols {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.9rem;
+    }
+
+    .about-pill {
+    border-radius: var(--radius-lg);
+    background: rgba(255, 255, 255, 0.96);
+    padding: 0.8rem 0.9rem;
+    font-size: 0.84rem;
+    color: var(--text-soft);
+    box-shadow: 0 12px 30px rgba(41, 51, 125, 0.09);
+    }
+
+    .about-pill strong {
+    display: block;
+    font-size: 0.9rem;
+    color: var(--text-main);
+    margin-bottom: 0.15rem;
+    }
+
+    .about-diffs {
+    margin-top: 1.2rem;
+    border-radius: var(--radius-lg);
+    background: #ffff;
+    padding: 1rem 1.1rem;
+    box-shadow: 0 16px 40px rgba(41, 51, 125, 0.1);
+    }
+
+    .about-diffs h4 {
+    font-family: "Baloo 2", cursive;
+    font-size: 1.05rem;
+    margin-bottom: 0.6rem;
+    }
+
+    .about-diffs ul {
+    list-style: none;
+    display: grid;
+    gap: 0.35rem;
+    font-size: 0.85rem;
+    color: var(--text-soft);
+    }
+
+    .about-diffs li::before {
+    content: "✓";
+    color: var(--primary);
+    margin-right: 0.35rem;
+    font-weight: 700;
+    }
+
+    .about-highlight-card {
+    border-radius: var(--radius-lg);
+    background: linear-gradient(135deg, #4fd1c5, #b19cff);
+    padding: 1.3rem 1.1rem;
+    color: #ffff;
+    box-shadow: 0 20px 50px rgba(41, 51, 125, 0.5);
+    margin-top: 1.2rem;
+    }
+
+    .about-highlight-card h3 {
+    font-family: "Baloo 2", cursive;
+    font-size: 1.25rem;
+    margin-bottom: 0.45rem;
+    text-align: center;
+    }
+
+    .about-highlight-card p {
+    font-size: 0.88rem;
+    margin-bottom: 0.7rem;
+    }
+
+    .about-highlight-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    padding: 0.4rem 0.75rem;
+    border-radius: var(--radius-pill);
+    background: rgba(255, 255, 255, 0.22);
+    font-size: 0.8rem;
+    }
+
+    /* CONTATO */
+
+    .contact-grid {
+    margin-top: 2rem;
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    gap: 2rem;
+    }
+
+    .contact-card {
+    border-radius: var(--radius-lg);
+    background: #ffff;
+    padding: 1.3rem 1.1rem 1.4rem;
+    box-shadow: 0 18px 45px rgba(41, 51, 125, 0.12);
+    }
+
+    .contact-card h3 {
+    font-family: "Baloo 2", cursive;
+    font-size: 1.1rem;
+    margin-bottom: 0.6rem;
+    }
+
+    .form-group {
+    margin-bottom: 0.8rem;
+    }
+
+    .form-group label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 500;
+    margin-bottom: 0.25rem;
+    }
+
+    .form-control {
+    width: 100%;
+    border-radius: 12px;
+    border: 1px solid rgba(177, 156, 255, 0.45);
+    padding: 0.6rem 0.7rem;
+    font-size: 0.9rem;
+    outline: none;
+    transition: border-color 0.15s ease-out, box-shadow 0.15s ease-out;
+    font-family: inherit;
+    }
+
+    .form-control:focus {
+    border-color: var(--secondary);
+    box-shadow: 0 0 0 3px rgba(79, 209, 197, 0.25);
+    }
+
+    textarea.form-control {
+    min-height: 90px;
+    resize: vertical;
+    }
+
+    .form-checkbox {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.5rem;
+    margin-top: 0.6rem;
+    font-size: 0.82rem;
+    color: var(--text-soft);
+    }
+
+    .form-checkbox input[type="checkbox"] {
+    margin-top: 0.2rem;
+    cursor: pointer;
+    }
+
+    .contact-info {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.8rem;
+    font-size: 0.85rem;
+    margin-bottom: 0.8rem;
+    }
+
+    .contact-info-bottom {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.8rem;
+    font-size: 0.85rem;
+    margin-bottom: 0.8rem;
+    }
+
+    .contact-info-horario {
+    display: grid;
+    grid-template-columns: 1fr;
+    font-size: 0.85rem;
+    }
+
+    .contact-info-item {
+    display: flex;
+    flex-direction: column;
+    }
+
+    .contact-item-title {
+    font-weight: 600;
+    margin-bottom: 0.15rem;
+    }
+
+    .contact-info-item a {
+    color: var(--secondary);
+    transition: color 0.2s;
+    }
+
+    .contact-info-item a:hover {
+    color: var(--primary);
+    }
+
+    /* GALERIA */
+    .gallery-filters {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+    }
+
+    .filter-btn {
+    padding: 0.5rem 1rem;
+    border-radius: var(--radius-pill);
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid rgba(177, 156, 255, 0.45);
+    color: var(--text-main);
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    }
+
+    .filter-btn.active,
+    .filter-btn:hover {
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    color: white;
+    border-color: transparent;
+    }
+
+    .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2rem;
+    }
+
+    .gallery-item {
+    position: relative;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(41, 51, 125, 0.15);
+    transition: transform 0.3s ease;
+    cursor: pointer;
+    }
+
+    .gallery-item:hover {
+    transform: translateY(-5px);
+    }
+
+    .gallery-item img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    }
+
+    .gallery-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 1.5rem;
+    transform: translateY(100%);
+    transition: transform 0.3s ease;
+    }
+
+    .gallery-item:hover .gallery-overlay {
+    transform: translateY(0);
+    }
+
+    .gallery-overlay h3 {
+    font-family: "Baloo 2", cursive;
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+    color: var(--text-main);
+    }
+
+    .gallery-overlay p {
+    font-size: 0.9rem;
+    color: var(--text-soft);
+    margin-bottom: 1rem;
+    }
+
+    /* GALERIA MODAL COM CARROSSEL */
+    .gallery-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(5px);
+    }
+
+    .gallery-modal.active {
+    opacity: 1;
+    visibility: visible;
+    }
+
+    .gallery-modal-content {
+    position: relative;
+    max-width: 90%;
+    max-height: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    }
+
+    .carousel-container {
+    position: relative;
+    width: 100%;
+    max-width: 800px;
+    }
+
+    .carousel {
+    display: flex;
+    overflow: hidden;
+    border-radius: 12px;
+    }
+
+    .carousel-item {
+    min-width: 100%;
+    transition: transform 0.5s ease;
+    }
+
+    .carousel-item img {
+    width: 100%;
+    display: block;
+    max-height: 70vh;
+    object-fit: contain;
+    }
+
+    .carousel-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255, 255, 255, 0.3);
+    color: white;
+    border: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: 1.5rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    }
+
+    .carousel-nav:hover {
+    background: rgba(255, 255, 255, 0.5);
+    }
+
+    .carousel-prev {
+    left: 15px;
+    }
+
+    .carousel-next {
+    right: 15px;
+    }
+
+    .carousel-indicators {
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+    gap: 10px;
+    }
+
+    .indicator {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.5);
+    cursor: pointer;
+    transition: background 0.3s ease;
+    }
+
+    .indicator.active {
+    background: white;
+    }
+
+    .gallery-modal-close {
+    position: absolute;
+    top: -40px;
+    right: 0;
+    color: white;
+    font-size: 2rem;
+    cursor: pointer;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: all 0.2s ease;
+    }
+
+    .gallery-modal-close:hover {
+    background: rgba(255, 255, 255, 0.1);
+    transform: rotate(90deg);
+    }
+
+    .gallery-modal-cta {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    padding: 0.6rem 1.2rem;
+    border-radius: var(--radius-pill);
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    color: white;
+    font-weight: 600;
+    font-size: 0.9rem;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+    z-index: 1001;
+    }
+
+    .gallery-modal-cta:hover {
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+    }
+
+    .gallery-modal-info {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    background: rgba(0, 0, 0, 0.7);
+    color: white;
+    padding: 1rem;
+    border-radius: 12px;
+    max-width: 50%;
+    }
+
+    .gallery-modal-info h3 {
+    font-family: "Baloo 2", cursive;
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+    }
+
+    .gallery-modal-info p {
+    font-size: 0.9rem;
+    margin-bottom: 0;
+    }
+
+    /* CARRINHO */
+    .cart-page {
+    padding: 2rem 0 3rem;
+    }
+
+    .cart-empty {
+    text-align: center;
+    padding: 3rem 1rem;
+    }
+
+    .cart-empty-icon {
+    font-size: 4rem;
+    color: var(--text-soft);
+    margin-bottom: 1rem;
+    }
+
+    .cart-empty h2 {
+    font-family: "Baloo 2", cursive;
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+    }
+
+    .cart-empty p {
+    color: var(--text-soft);
+    margin-bottom: 1.5rem;
+    }
+
+    .cart-content {
+    display: grid;
+    grid-template-columns: 1fr 380px;
+    gap: 2rem;
+    margin-top: 2rem;
+    }
+
+    .cart-items {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    }
+
+    .cart-item {
+    display: grid;
+    grid-template-columns: 100px 1fr auto;
+    gap: 1rem;
+    padding: 1rem;
+    background: white;
+    border-radius: var(--radius-lg);
+    box-shadow: 0 8px 20px rgba(41, 51, 125, 0.08);
+    }
+
+    .cart-item-img {
+    width: 100px;
+    height: 100px;
+    border-radius: var(--radius-md);
+    object-fit: cover;
+    }
+
+    .cart-item-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    }
+
+    .cart-item-title {
+    font-weight: 600;
+    font-size: 1rem;
+    margin-bottom: 0.3rem;
+    }
+
+    .cart-item-price {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--primary-dark);
+    }
+
+    .cart-item-qty {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+    }
+
+    .qty-btn {
+    width: 28px;
+    height: 28px;
+    border-radius: 6px;
+    border: 1px solid rgba(177, 156, 255, 0.4);
+    background: white;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+    }
+
+    .qty-btn:hover {
+    background: var(--secondary);
+    color: white;
+    border-color: var(--secondary);
+    }
+
+    .qty-value {
+    min-width: 30px;
+    text-align: center;
+    font-weight: 600;
+    }
+
+    .cart-item-remove {
+    align-self: flex-start;
+    background: none;
+    border: none;
+    color: var(--text-soft);
+    cursor: pointer;
+    font-size: 1.2rem;
+    padding: 0.3rem;
+    transition: color 0.2s;
+    }
+
+    .cart-item-remove:hover {
+    color: var(--primary);
+    }
+
+    .cart-summary {
+    background: white;
+    border-radius: var(--radius-lg);
+    padding: 1.5rem;
+    box-shadow: 0 18px 45px rgba(41, 51, 125, 0.12);
+    height: fit-content;
+    position: sticky;
+    top: 100px;
+    }
+
+    .cart-summary h3 {
+    font-family: "Baloo 2", cursive;
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    }
+
+    .cart-summary-line {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.7rem;
+    font-size: 0.9rem;
+    }
+
+    .cart-summary-line.total {
+    font-size: 1.1rem;
+    font-weight: 700;
+    padding-top: 0.7rem;
+    border-top: 2px solid rgba(177, 156, 255, 0.2);
+    margin-top: 0.5rem;
+    }
+
+    .cart-summary .btn-primary {
+    width: 100%;
+    justify-content: center;
+    margin-top: 1rem;
+    }
+
+    /* Estilos para o formulário de entrega e pagamento */
+    .delivery-form, .payment-form {
+    margin-top: 14px;
+    background: white;
+    border-radius: var(--radius-lg);
+    padding: 1.5rem;
+    box-shadow: 0 8px 20px rgba(41, 51, 125, 0.08);
+    }
+
+    .form-row {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    }
+
+    .form-group {
+    flex: 1;
+    }
+
+    .form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    color: var(--text-main);
+    }
+
+    .form-control {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid rgba(177, 156, 255, 0.45);
+    border-radius: 12px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 1rem;
+    }
+
+    .form-control:focus {
+    outline: none;
+    border-color: var(--secondary);
+    box-shadow: 0 0 0 3px rgba(79, 209, 197, 0.25);
+    }
+
+    .payment-methods {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 1rem;
+    }
+
+    .payment-option {
+    display: flex;
+    align-items: center;
+    padding: 1rem;
+    border: 1px solid rgba(177, 156, 255, 0.45);
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.2s;
+    }
+
+    .payment-option:hover {
+    background: rgba(255, 255, 255, 0.96);
+    box-shadow: 0 4px 12px rgba(41, 51, 125, 0.08);
+    }
+
+    .payment-option.selected {
+    border-color: var(--primary);
+    background: rgba(255, 111, 167, 0.1);
+    }
+
+    .payment-option input {
+    margin-right: 1rem;
+    }
+
+    .installments-option {
+    margin-top: 1rem;
+    }
+
+    .installments-select {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid rgba(177, 156, 255, 0.45);
+    border-radius: 12px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 1rem;
+    }
+
+    /* FOOTER */
+
+    footer {
+    margin-top: 3rem;
+    border-top: 1px solid rgba(177, 156, 255, 0.25);
+    background: rgba(255, 255, 255, 0.9);
+    }
+
+    .footer-inner {
+    padding: 1.8rem 0 1.2rem;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2rem;
+    font-size: 0.86rem;
+    color: var(--text-soft);
+    }
+
+    .footer-logo-title {
+    font-family: "Baloo 2", cursive;
+    font-size: 1.1rem;
+    margin-bottom: 0.2rem;
+    }
+
+    .footer-links h4 {
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    font-size: 0.92rem;
+    color: var(--text-main);
+    }
+
+    .footer-links ul {
+    list-style: none;
+    display: grid;
+    gap: 0.3rem;
+    }
+
+    .footer-links a {
+    cursor: pointer;
+    transition: color 0.2s;
+    }
+
+    .footer-links a:hover {
+    color: var(--primary);
+    }
+
+    .footer-bottom {
+    text-align: center;
+    font-size: 0.8rem;
+    padding-bottom: 1.2rem;
+    color: var(--text-soft);
+    }
+
+    /* WHATSAPP FLOATING BUTTON */
+
+    .whatsapp-btn {
+    position: fixed;
+    right: 18px;
+    bottom: 18px;
+    width: 58px;
+    height: 58px;
+    border-radius: 999px;
+    background: #25d366;
+    color: #ffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.6rem;
+    box-shadow: 0 20px 45px rgba(37, 211, 102, 0.5);
+    cursor: pointer;
+    z-index: 60;
+    animation: pulse-wa 2.4s infinite;
+    }
+
+    @keyframes pulse-wa {
+    0% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.45);
+    }
+    70% {
+    box-shadow: 0 0 0 18px rgba(37, 211, 102, 0);
+    }
+    100% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+    }
+    }
+
+    .whatsapp-tooltip {
+    position: absolute;
+    right: 70px;
+    bottom: 14px;
+    background: #ffff;
+    color: var(--text-main);
+    padding: 0.45rem 0.7rem;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.16);
+    white-space: nowrap;
+    }
+
+    /* RESPONSIVE */
+
+    @media (max-width: 960px) {
+    .benefits-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .products-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .contact-grid {
+    grid-template-columns: minmax(0, 1fr);
+    }
+
+    .contact-info {
+    grid-template-columns: 1fr;
+    }
+
+    .contact-info-bottom {
+    grid-template-columns: 1fr;
+    }
+
+    .cart-content {
+    grid-template-columns: 1fr;
+    }
+
+    .footer-inner {
+    grid-template-columns: 1fr;
+    }
+    }
+
+    @media (max-width: 720px) {
+    .nav-links {
+    display: none;
+    }
+
+    .nav-toggle {
+    display: block;
+    }
+
+    .nav-mobile {
+    display: none;
+    }
+
+    .hero {
+    padding: 2.5rem 0 3.5rem;
+    }
+
+    .hero-title {
+    font-size: 2.1rem;
+    }
+
+    .benefits-grid,
+    .products-grid,
+    .about-cols {
+    grid-template-columns: minmax(0, 1fr);
+    }
+
+    .cart-item {
+    grid-template-columns: 80px 1fr;
+    }
+
+    .cart-item-remove {
+    grid-column: 2;
+    justify-self: end;
+    }
+
+    .gallery-modal-img {
+    max-width: 95vw;
+    max-height: 60vh;
+    }
+    }
+
+    .nav-mobile.open {
+    display: flex;
+    }
+  </style>
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="container">
+    <nav class="nav">
+    <div class="logo-area" onclick="navigateTo('inicio')">
+    <div class="logo-icon">
+    <span>M</span>
+    </div>
+    <div class="logo-text">
+    <div class="logo-text-title">Meu Papel</div>
+    <div class="logo-text-sub">
+    Cursos e Recursos Terapêuticos
+    </div>
+    </div>
+    </div>
+
+    <div class="nav-links">
+    <a onclick="navigateTo('inicio')">Início</a>
+    <a onclick="navigateTo('produtos')">Produtos</a>
+    <a onclick="navigateTo('galeria')">Galeria</a>
+    <a onclick="navigateTo('sobre')">Sobre</a>
+    <a onclick="navigateTo('contato')">Contato</a>
+    <a onclick="navigateTo('produtos')" class="nav-cta">Ver Catálogo Completo</a>
+    <div class="cart-icon" onclick="navigateTo('carrinho')">
+    <i class="fas fa-shopping-cart"></i>
+    <span class="cart-badge" id="cartBadge">0</span>
+    </div>
+    </div>
+
+    <div class="nav-toggle" id="navToggle">
+    <i class="fas fa-bars"></i>
+    </div>
+    </nav>
+
+    <div class="nav-mobile" id="navMobile">
+    <a onclick="navigateTo('inicio')">Início</a>
+    <a onclick="navigateTo('produtos')">Produtos</a>
+    <a onclick="navigateTo('galeria')">Galeria</a>
+    <a onclick="navigateTo('sobre')">Sobre</a>
+    <a onclick="navigateTo('contato')">Contato</a>
+    <a onclick="navigateTo('produtos')" class="nav-cta">Ver Catálogo Completo</a>
+    </div>
+    </div>
+  </header>
+
+  <!-- PÁGINA INÍCIO -->
+  <div id="page-inicio" class="page active">
+    <!-- HERO -->
+    <main class="hero">
+    <div class="container">
+    <div class="hero-content">
+    <div class="hero-badge">
+    <span>★</span>
+    Produtos terapêuticos infantis pensados para profissionais da saúde
+    </div>
+    <h1 class="hero-title">
+    Monte sessões
+    <span class="highlight">lúdicas</span>, inclusivas
+    e clinicamente eficientes.
+    </h1>
+    <p class="hero-subtitle">
+    Brinquedos e recursos terapêuticos cuidadosamente selecionados para
+    fisioterapeutas, terapeutas ocupacionais e profissionais que desejam unir
+    resultado clínico, encantamento e vínculo com as crianças.
+    </p>
+
+    <div class="hero-cta-row">
+    <a onclick="navigateTo('produtos')" class="btn-primary">
+    Ver catálogo completo
+    <span>→</span>
+    </a>
+    <a onclick="navigateTo('contato')" class="btn-ghost">
+    Falar com especialista
+    <i class="fas fa-comments"></i>
+    </a>
+    </div>
+
+    <div class="hero-badges">
+    <div class="hero-badge-item">
+    <div class="hero-badge-dot"></div>
+    <span>Testados e aprovados por profissionais da área</span>
+    </div>
+    <div class="hero-badge-item">
+    <div class="hero-badge-dot"></div>
+    <span>Indicações claras de uso terapêutico em cada brinquedo</span>
+    </div>
+    <div class="hero-badge-item">
+    <div class="hero-badge-dot"></div>
+    <span>Estímulos motores, sensoriais e cognitivos em um só lugar</span>
+    </div>
+    <div class="hero-badge-item">
+    <div class="hero-badge-dot"></div>
+    <span>Estoque limitado em alguns kits – garanta os seus agora</span>
+    </div>
+    </div>
+
+    <!-- CTA FIXO NO INÍCIO -->
+    <div class="cta-hero-card">
+    <div class="cta-hero-tag">
+    <div class="cta-hero-tag-dot"></div>
+    Sessão lúdica em andamento
+    </div>
+    <div class="cta-hero-title">Kit Sensorial Completo</div>
+    <div class="cta-hero-sub">
+    Integração sensorial, consciência corporal e foco em inclusão.
+    </div>
+
+    <div class="cta-hero-grid">
+    <div class="cta-hero-item">
+    <strong>Objetivos Terapêuticos</strong>
+    Motricidade fina, regulação sensorial, coordenação olho-mão.
+    </div>
+    <div class="cta-hero-item">
+    <strong>Indicado para</strong>
+    TEA, TDAH, atraso motor e estimulação precoce.
+    </div>
+    </div>
+
+    <div class="cta-hero-progress">
+    Sessões com maior engajamento infantil
+    <div class="cta-hero-progress-bar">
+    <div class="cta-hero-progress-fill"></div>
+    </div>
+    </div>
+    </div>
+    </div>
+    </div>
+    </main>
+
+    <!-- POR QUE ESCOLHER -->
+    <section>
+    <div class="container">
+    <div class="section-header">
+    <div class="section-eyebrow">Por que escolher</div>
+    <h2 class="section-title">Por que escolher nossos produtos?</h2>
+    <p class="section-subtitle">
+    Cada item do catálogo é selecionado com olhar clínico e sensível às
+    necessidades das crianças, garantindo resultados e encantamento.
+    </p>
+    </div>
+
+    <div class="benefits-grid">
+    <div class="benefit-card">
+    <div class="benefit-icon">🎯</div>
+    <div class="benefit-title">Resultados clínicos</div>
+    <div class="benefit-text">
+    Produtos pensados em objetivos terapêuticos específicos, otimizando
+    o tempo de sessão e o plano terapêutico.
+    </div>
+    </div>
+
+    <div class="benefit-card">
+    <div class="benefit-icon">✨</div>
+    <div class="benefit-title">Encantamento e engajamento</div>
+    <div class="benefit-text">
+    Brinquedos que capturam a imaginação das crianças e mantêm o foco
+    durante toda a terapia.
+    </div>
+    </div>
+
+    <div class="benefit-card">
+    <div class="benefit-icon">🤝</div>
+    <div class="benefit-title">Vínculo terapeuta–criança</div>
+    <div class="benefit-text">
+    Recursos que facilitam a conexão e criam um ambiente acolhedor,
+    seguro e divertido.
+    </div>
+    </div>
+    </div>
+    </div>
+    </section>
+  </div>
+
+  <!-- PÁGINA PRODUTOS -->
+  <div id="page-produtos" class="page">
+    <section>
+    <div class="container">
+    <div class="section-header">
+    <div class="section-eyebrow">Catálogo</div>
+    <h2 class="section-title">Nosso catálogo completo</h2>
+    <p class="section-subtitle">
+    Produtos cuidadosamente selecionados para tornar suas sessões
+    terapêuticas mais eficazes, lúdicas e inclusivas.
+    </p>
+    </div>
+
+    <div class="products-grid">
+    <!-- Produto 1 -->
+    <article class="product-card" data-product-id="1">
+    <div class="product-img-wrap">
+    <img
+    src="https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?w=800&q=80"
+    alt="Kit sensorial completo"
+    />
+    <div class="product-tag">
+    <span>●</span>
+    Estoque limitado
+    </div>
+    </div>
+    <div class="product-body">
+    <h3 class="product-title">Kit Sensorial Completo</h3>
+    <p class="product-desc">
+    Conjunto com 12 peças variadas para estimulação sensorial e tátil.
+    </p>
+    <div class="product-meta">
+    <strong>Uso terapêutico:</strong> Integração sensorial, consciência corporal.
+    </div>
+    <div class="product-benefits">
+    <span>Benefícios:</span>
+    <ul>
+    <li>Desenvolve percepção tátil</li>
+    <li>Estimula coordenação motora fina</li>
+    <li>Auxilia na regulação sensorial</li>
+    <li>Ideal para autismo e TDAH</li>
+    </ul>
+    </div>
+    <div class="product-footer">
+    <div class="product-price-area">
+    <div class="product-price">R$ 289,90</div>
+    <div class="product-installment">ou 10x de R$ 28,99</div>
+    </div>
+    <button class="product-cta" type="button" onclick="openThemeModal(1, event)">
+    Comprar agora
+    </button>
+    </div>
+    </div>
+    </article>
+
+    <!-- Produto 2 -->
+    <article class="product-card" data-product-id="2">
+    <div class="product-img-wrap">
+    <img
+    src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&q=80"
+    alt="Bola terapêutica premium"
+    />
+    </div>
+    <div class="product-body">
+    <h3 class="product-title">Bola Terapêutica Premium</h3>
+    <p class="product-desc">
+    Bola suíça 65cm com textura antiderrapante e bomba inclusa.
+    </p>
+    <div class="product-meta">
+    <strong>Uso terapêutico:</strong> Equilíbrio, fortalecimento de core,
+    propriocepção.
+    </div>
+    <div class="product-benefits">
+    <span>Benefícios:</span>
+    <ul>
+    <li>Fortalece musculatura postural</li>
+    <li>Melhora equilíbrio e coordenação</li>
+    <li>Estimula propriocepção</li>
+    <li>Material premium e durável</li>
+    </ul>
+    </div>
+    <div class="product-footer">
+    <div class="product-price-area">
+    <div class="product-price">R$ 159,90</div>
+    <div class="product-installment">ou 6x de R$ 26,65</div>
+    </div>
+    <button class="product-cta" type="button" onclick="openThemeModal(2, event)">
+    Comprar agora
+    </button>
+    </div>
+    </div>
+    </article>
+
+    <!-- Produto 3 -->
+    <article class="product-card" data-product-id="3">
+    <div class="product-img-wrap">
+    <img
+    src="https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=800&q=80"
+    alt="Quebra-cabeça cognitivo 3D"
+    />
+    </div>
+    <div class="product-body">
+    <h3 class="product-title">Quebra-Cabeça Cognitivo 3D</h3>
+    <p class="product-desc">
+    Peças geométricas coloridas para encaixe e construção tridimensional.
+    </p>
+    <div class="product-meta">
+    <strong>Uso terapêutico:</strong> Raciocínio lógico, coordenação visomotora.
+    </div>
+    <div class="product-benefits">
+    <span>Benefícios:</span>
+    <ul>
+    <li>Desenvolve raciocínio espacial</li>
+    <li>Estimula resolução de problemas</li>
+    <li>Fortalece coordenação visomotora</li>
+    <li>Promove foco e concentração</li>
+    </ul>
+    </div>
+    <div class="product-footer">
+    <div class="product-price-area">
+    <div class="product-price">R$ 124,90</div>
+    <div class="product-installment">ou 5x de R$ 24,98</div>
+    </div>
+    <button class="product-cta" type="button" onclick="openThemeModal(3, event)">
+    Comprar agora
+    </button>
+    </div>
+    </div>
+    </article>
+
+    <!-- Produto 4 -->
+    <article class="product-card" data-product-id="4">
+    <div class="product-img-wrap">
+    <img
+    src="https://images.unsplash.com/photo-1566454544949-8be7afc0e455?w=800&q=80"
+    alt="Tapete interativo musical"
+    />
+    <div class="product-tag">
+    <span>●</span>
+    Estoque limitado
+    </div>
+    </div>
+    <div class="product-body">
+    <h3 class="product-title">Tapete Interativo Musical</h3>
+    <p class="product-desc">
+    Tapete sensorial com sons e luzes para estimulação multissensorial.
+    </p>
+    <div class="product-meta">
+    <strong>Uso terapêutico:</strong> Estimulação auditiva, motricidade ampla.
+    </div>
+    <div class="product-benefits">
+    <span>Benefícios:</span>
+    <ul>
+    <li>Estimula sistema auditivo</li>
+    <li>Desenvolve motricidade global</li>
+    <li>Promove integração sensorial</li>
+    <li>Atividades interativas variadas</li>
+    </ul>
+    </div>
+    <div class="product-footer">
+    <div class="product-price-area">
+    <div class="product-price">R$ 349,90</div>
+    <div class="product-installment">ou 12x de R$ 29,16</div>
+    </div>
+    <button class="product-cta" type="button" onclick="openThemeModal(4, event)">
+    Comprar agora
+    </button>
+    </div>
+    </div>
+    </article>
+
+    <!-- Produto 5 -->
+    <article class="product-card" data-product-id="5">
+    <div class="product-img-wrap">
+    <img
+    src="https://images.unsplash.com/photo-1560185893-a55cbc8c57e8?w=800&q=80"
+    alt="Blocos de equilíbrio"
+    />
+    </div>
+    <div class="product-body">
+    <h3 class="product-title">Blocos de Equilíbrio</h3>
+    <p class="product-desc">
+    Set com 6 blocos de diferentes alturas e superfícies para desafios
+    progressivos.
+    </p>
+    <div class="product-meta">
+    <strong>Uso terapêutico:</strong> Equilíbrio dinâmico, propriocepção, força.
+    </div>
+    <div class="product-benefits">
+    <span>Benefícios:</span>
+    <ul>
+    <li>Desafia equilíbrio progressivamente</li>
+    <li>Fortalece membros inferiores</li>
+    <li>Estimula confiança motora</li>
+    <li>Superfícies antiderrapantes</li>
+    </ul>
+    </div>
+    <div class="product-footer">
+    <div class="product-price-area">
+    <div class="product-price">R$ 199,90</div>
+    <div class="product-installment">ou 8x de R$ 24,99</div>
+    </div>
+    <button class="product-cta" type="button" onclick="addToCart(5, event)">
+    Comprar agora
+    </button>
+    </div>
+    </div>
+    </article>
+
+    <!-- Produto 6 -->
+    <article class="product-card" data-product-id="6">
+    <div class="product-img-wrap">
+    <img
+    src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80"
+    alt="Kit motricidade fina"
+    />
+    </div>
+    <div class="product-body">
+    <h3 class="product-title">Kit Motricidade Fina</h3>
+    <p class="product-desc">
+    15 atividades para desenvolvimento de pinça e precisão manual.
+    </p>
+    <div class="product-meta">
+    <strong>Uso terapêutico:</strong> Coordenação motora fina, preensão.
+    </div>
+    <div class="product-benefits">
+    <span>Benefícios:</span>
+    <ul>
+    <li>Prepara para a escrita</li>
+    <li>Fortalece músculos das mãos</li>
+    <li>Desenvolve pinça fina</li>
+    <li>Atividades progressivas</li>
+    </ul>
+    </div>
+    <div class="product-footer">
+    <div class="product-price-area">
+    <div class="product-price">R$ 179,90</div>
+    <div class="product-installment">ou 7x de R$ 25,70</div>
+    </div>
+    <button class="product-cta" type="button" onclick="addToCart(6, event)">
+    Comprar agora
+    </button>
+    </div>
+    </div>
+    </article>
+    </div>
+
+    <div class="cta-final">
+    <div>
+    <h3>Pronto para transformar suas sessões?</h3>
+    <p>
+    Explore nosso catálogo completo e descubra os produtos perfeitos para
+    o seu consultório, clínica ou instituição.
+    </p>
+    </div>
+    <a onclick="navigateTo('contato')" class="btn-primary">
+    Falar com especialista
+    <i class="fas fa-arrow-right"></i>
+    </a>
+    </div>
+    </div>
+    </section>
+  </div>
+
+  <!-- PÁGINA SOBRE -->
+  <div id="page-sobre" class="page">
+    <section>
+    <div class="container">
+    <div class="section-header">
+    <div class="section-eyebrow">Sobre nós</div>
+    <h2 class="section-title">Sobre Meu Papel</h2>
+    </div>
+
+    <div class="about-grid">
+    <div class="about-text">
+    <p>
+    Somos especialistas em produtos terapêuticos infantis, com foco
+    especial em crianças com necessidades especiais. Nossa missão é
+    fornecer aos profissionais de saúde ferramentas de alta qualidade
+    que tornem as sessões terapêuticas mais eficazes, lúdicas e
+    inclusivas.
+    </p>
+
+    <div class="about-cols">
+    <div class="about-pill">
+    <strong>Nossa Missão</strong>
+    Transformar sessões terapêuticas através de produtos que unem
+    eficácia clínica e encantamento infantil.
+    </div>
+    <div class="about-pill">
+    <strong>Nossa Visão</strong>
+    Ser referência em produtos terapêuticos que promovem inclusão e
+    desenvolvimento infantil.
+    </div>
+    <div class="about-pill">
+    <strong>Nossos Valores</strong>
+    Qualidade, inclusão, profissionalismo e compromisso com o
+    desenvolvimento infantil.
+    </div>
+    </div>
+
+    <div class="about-diffs">
+    <h4>Diferenciais Meu Papel</h4>
+    <ul>
+    <li>Produtos testados e aprovados por fisioterapeutas e terapeutas ocupacionais</li>
+    <li>Indicações terapêuticas claras e detalhadas para cada produto</li>
+    <li>Foco em inclusão e atendimento a necessidades especiais</li>
+    <li>Suporte especializado para escolha de produtos adequados</li>
+    <li>Materiais de alta qualidade e durabilidade garantida</li>
+    </ul>
+    </div>
+
+    <div class="about-highlight-card">
+    <h3>Mais do que brinquedos, ferramentas de desenvolvimento.</h3>
+    <p>
+    Cada peça do nosso catálogo é escolhida em parceria com
+    profissionais da área, levando em conta segurança, usabilidade,
+    durabilidade e, principalmente, o impacto positivo na rotina
+    terapêutica das crianças.
+    </p>
+    <div class="about-highlight-pill">
+    <span>💡</span>
+    <span>Atendimento personalizado para clínicas, escolas e instituições.</span>
+    </div>
+    </div>
+    </div>
+    </div>
+    </div>
+    </section>
+  </div>
+
+  <!-- PÁGINA GALERIA -->
+  <div id="page-galeria" class="page">
+    <section>
+    <div class="container">
+    <div class="section-header">
+    <div class="section-eyebrow">Galeria</div>
+    <h2 class="section-title">Nossos Produtos em Detalhes</h2>
+    <p class="section-subtitle">
+    Conheça melhor nossos produtos terapêuticos através desta galeria interativa.
+    </p>
+    </div>
+
+    <div class="gallery-filters">
+    <button class="filter-btn active" data-filter="all">Todos</button>
+    <button class="filter-btn" data-filter="sensorial">Sensorial</button>
+    <button class="filter-btn" data-filter="motricidade">Motricidade</button>
+    <button class="filter-btn" data-filter="equilibrio">Equilíbrio</button>
+    </div>
+
+    <div class="gallery-grid">
+    <!-- Produto 1 - Kit Sensorial Completo -->
+    <div class="gallery-item" data-product-id="1" data-category="sensorial" data-title="Kit Sensorial Completo" data-desc="Conjunto com 12 peças variadas para estimulação sensorial e tátil.">
+    <img src="https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?w=800&q=80" alt="Kit Sensorial Completo">
+    <div class="gallery-overlay">
+    <h3>Kit Sensorial Completo</h3>
+    <p>Conjunto com 12 peças variadas para estimulação sensorial e tátil.</p>
+    <button class="btn-primary" onclick="event.stopPropagation(); openGalleryModal(1)">Ver Galeria</button>
+    </div>
+    </div>
+
+    <!-- Produto 2 - Bola Terapêutica Premium -->
+    <div class="gallery-item" data-product-id="2" data-category="equilibrio" data-title="Bola Terapêutica Premium" data-desc="Bola suíça 65cm com textura antiderrapante e bomba inclusa.">
+    <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&q=80" alt="Bola Terapêutica Premium">
+    <div class="gallery-overlay">
+    <h3>Bola Terapêutica Premium</h3>
+    <p>Bola suíça 65cm com textura antiderrapante e bomba inclusa.</p>
+    <button class="btn-primary" onclick="event.stopPropagation(); openGalleryModal(2)">Ver Galeria</button>
+    </div>
+    </div>
+
+    <!-- Produto 3 - Quebra-Cabeça Cognitivo 3D -->
+    <div class="gallery-item" data-product-id="3" data-category="motricidade" data-title="Quebra-Cabeça Cognitivo 3D" data-desc="Peças geométricas coloridas para encaixe e construção tridimensional.">
+    <img src="https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=800&q=80" alt="Quebra-Cabeça Cognitivo 3D">
+    <div class="gallery-overlay">
+    <h3>Quebra-Cabeça Cognitivo 3D</h3>
+    <p>Peças geométricas coloridas para encaixe e construção tridimensional.</p>
+    <button class="btn-primary" onclick="event.stopPropagation(); openGalleryModal(3)">Ver Galeria</button>
+    </div>
+    </div>
+
+    <!-- Produto 4 - Tapete Interativo Musical -->
+    <div class="gallery-item" data-product-id="4" data-category="sensorial" data-title="Tapete Interativo Musical" data-desc="Tapete sensorial com sons e luzes para estimulação multissensorial.">
+    <img src="https://images.unsplash.com/photo-1566454544949-8be7afc0e455?w=800&q=80" alt="Tapete Interativo Musical">
+    <div class="gallery-overlay">
+    <h3>Tapete Interativo Musical</h3>
+    <p>Tapete sensorial com sons e luzes para estimulação multissensorial.</p>
+    <button class="btn-primary" onclick="event.stopPropagation(); openGalleryModal(4)">Ver Galeria</button>
+    </div>
+    </div>
+
+    <!-- Produto 5 - Blocos de Equilíbrio -->
+    <div class="gallery-item" data-product-id="5" data-category="equilibrio" data-title="Blocos de Equilíbrio" data-desc="Set com 6 blocos de diferentes alturas e superfícies para desafios progressivos.">
+    <img src="https://images.unsplash.com/photo-1560185893-a55cbc8c57e8?w=800&q=80" alt="Blocos de Equilíbrio">
+    <div class="gallery-overlay">
+    <h3>Blocos de Equilíbrio</h3>
+    <p>Set com 6 blocos de diferentes alturas e superfícies para desafios progressivos.</p>
+    <button class="btn-primary" onclick="event.stopPropagation(); openGalleryModal(5)">Ver Galeria</button>
+    </div>
+    </div>
+
+    <!-- Produto 6 - Kit Motricidade Fina -->
+    <div class="gallery-item" data-product-id="6" data-category="motricidade" data-title="Kit Motricidade Fina" data-desc="15 atividades para desenvolvimento de pinça e precisão manual.">
+    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80" alt="Kit Motricidade Fina">
+    <div class="gallery-overlay">
+    <h3>Kit Motricidade Fina</h3>
+    <p>15 atividades para desenvolvimento de pinça e precisão manual.</p>
+    <button class="btn-primary" onclick="event.stopPropagation(); openGalleryModal(6)">Ver Galeria</button>
+    </div>
+    </div>
+    </div>
+    </div>
+    </section>
+  </div>
+
+  <!-- MODAL DA GALERIA COM CARROSSEL -->
+  <div class="gallery-modal" id="galleryModal">
+    <div class="gallery-modal-content">
+    <span class="gallery-modal-close" id="closeModal">×</span>
+    <div class="carousel-container">
+    <div class="carousel" id="carousel">
+    <!-- Imagens do carrossel serão inseridas aqui via JavaScript -->
+    </div>
+    <button class="carousel-nav carousel-prev" id="prevBtn">❮</button>
+    <button class="carousel-nav carousel-next" id="nextBtn">❯</button>
+    <div class="carousel-indicators" id="carouselIndicators">
+    <!-- Indicadores serão inseridos aqui via JavaScript -->
+    </div>
+    </div>
+    <div class="gallery-modal-info">
+    <h3 id="modalTitle">Título do Produto</h3>
+    <p id="modalDesc">Descrição do produto</p>
+    </div>
+    <button class="gallery-modal-cta" id="modalCta">Comprar Agora</button>
+    </div>
+  </div>
+
+  <!-- PÁGINA CONTATO -->
+  <div id="page-contato" class="page">
+    <section>
+    <div class="container">
+    <div class="section-header">
+    <div class="section-eyebrow">Contato</div>
+    <h2 class="section-title">Fale com Meu Papel</h2>
+    <p class="section-subtitle">
+    Estamos aqui para ajudar você a encontrar os produtos ideais para a
+    sua prática terapêutica.
+    </p>
+    </div>
+
+    <div class="contact-grid">
+    <div class="contact-card">
+    <h3>Envie uma mensagem</h3>
+    <form id="contactForm">
+    <div class="form-group">
+    <label for="nome">Nome completo</label>
+    <input
+    id="nome"
+    name="nome"
+    type="text"
+    class="form-control"
+    placeholder="Seu nome"
+    required
+    />
+    </div>
+
+    <div class="form-group">
+    <label for="email">E-mail</label>
+    <input
+    id="email"
+    name="email"
+    type="email"
+    class="form-control"
+    placeholder="seu@email.com"
+    required
+    />
+    </div>
+
+    <div class="form-group">
+    <label for="mensagem">Mensagem</label>
+    <textarea
+    id="mensagem"
+    name="mensagem"
+    class="form-control"
+    placeholder="Conte um pouco sobre sua necessidade terapêutica :)"
+    required
+    ></textarea>
+    </div>
+
+    <div class="form-checkbox">
+    <input type="checkbox" id="newsletter" name="newsletter" />
+    <label for="newsletter">
+    Aceito receber e-mails com promoções, curiosidades e conteúdos de interesse sobre produtos terapêuticos.
+    </label>
+    </div>
+
+    <button type="submit" class="btn-primary">
+    Enviar mensagem
+    </button>
+    </form>
+    </div>
+
+    <div class="contact-card">
+    <h3>Informações de contato</h3>
+    <div class="contact-info">
+    <div class="contact-info-item">
+    <div class="contact-item-title">E-mail</div>
+    <div><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="422f2737322332272e213730312d31273027213730312d313602252f232b2e6c212d2f">[email protected]</a></div>
+    </div>
+    <div class="contact-info-item">
+    <div class="contact-item-title">WhatsApp</div>
+    <div>(11) 9999-9999</div>
+    </div>
+    </div>
+    <div class="contact-info-bottom">
+    <div class="contact-info-item">
+    <div class="contact-item-title">Localização</div>
+    <div>Florianópolis, SC</div>
+    </div>
+    <div class="contact-info-item">
+    <div class="contact-item-title">Instagram</div>
+    <div><a href="https://www.instagram.com/recursosmeupapel?igsh=Zmc4Z2FoamhqN2Jo&utm_source=qr" target="_blank">@recursosmeupapel</a></div>
+    </div>
+    </div>
+    <div class="contact-info-horario">
+    <div class="contact-info-item">
+    <div class="contact-item-title">Horário</div>
+    <div>Seg-Sex: 9h às 18h<br>Sáb: 9h às 12h</div>
+    </div>
+    </div>
+    </div>
+    </div>
+    </div>
+    </section>
+  </div>
+
+  <!-- PÁGINA CARRINHO -->
+  <div id="page-carrinho" class="page">
+    <section class="cart-page">
+    <div class="container">
+    <div class="section-header">
+    <h2 class="section-title">Carrinho de Compras</h2>
+    </div>
+
+    <div id="cartEmpty" class="cart-empty">
+    <div class="cart-empty-icon">🛒</div>
+    <h2>Seu carrinho está vazio</h2>
+    <p>Adicione produtos incríveis para começar suas sessões terapêuticas!</p>
+    <button class="btn-primary" onclick="navigateTo('produtos')">
+    Ver Produtos
+    </button>
+    </div>
+
+    <div id="cartContent" class="cart-content" style="display: none;">
+    <div>
+    <div class="cart-items" id="cartItems"></div>
+
+    <!-- Formulário de Entrega -->
+    <div class="delivery-form">
+    <h3>Endereço de Entrega</h3>
+    <div class="form-row">
+    <div class="form-group">
+    <label for="nome">Nome Completo</label>
+    <input type="text" id="nome" class="form-control" placeholder="Seu nome">
+    </div>
+    <div class="form-group">
+    <label for="cpf">CPF</label>
+    <input type="text" id="cpf" class="form-control" placeholder="000.000.000-00">
+    </div>
+    </div>
+    <div class="form-row">
+    <div class="form-group">
+    <label for="cep">CEP</label>
+    <input type="text" id="cep" class="form-control" placeholder="0000-000">
+    </div>
+    <div class="form-group">
+    <label for="endereco">Endereço</label>
+    <input type="text" id="endereco" class="form-control" placeholder="Rua, número">
+    </div>
+    </div>
+    <div class="form-row">
+    <div class="form-group">
+    <label for="complemento">Complemento</label>
+    <input type="text" id="complemento" class="form-control" placeholder="Apartamento, bloco, etc.">
+    </div>
+    <div class="form-group">
+    <label for="bairro">Bairro</label>
+    <input type="text" id="bairro" class="form-control" placeholder="Bairro">
+    </div>
+    </div>
+    <div class="form-row">
+    <div class="form-group">
+    <label for="cidade">Cidade</label>
+    <input type="text" id="cidade" class="form-control" placeholder="Cidade">
+    </div>
+    <div class="form-group">
+    <label for="estado">Estado</label>
+    <select id="estado" class="form-control">
+    <option value="">Selecione</option>
+    <option value="AC">Acre</option>
+    <option value="AL">Alagoas</option>
+    <option value="AP">Amapá</option>
+    <option value="AM">Amazonas</option>
+    <option value="BA">Bahia</option>
+    <option value="CE">Ceará</option>
+    <option value="DF">Distrito Federal</option>
+    <option value="ES">Espírito Santo</option>
+    <option value="GO">Goiás</option>
+    <option value="MA">Maranhão</option>
+    <option value="MT">Mato Grosso</option>
+    <option value="MS">Mato Grosso do Sul</option>
+    <option value="MG">Minas Gerais</option>
+    <option value="PA">Pará</option>
+    <option value="PB">Paraíba</option>
+    <option value="PR">Paraná</option>
+    <option value="PE">Pernambuco</option>
+    <option value="PI">Piauí</option>
+    <option value="RJ">Rio de Janeiro</option>
+    <option value="RN">Rio Grande do Norte</option>
+    <option value="RS">Rio Grande do Sul</option>
+    <option value="RO">Rondônia</option>
+    <option value="RR">Roraima</option>
+    <option value="SC">Santa Catarina</option>
+    <option value="SP">São Paulo</option>
+    <option value="SE">Sergipe</option>
+    <option value="TO">Tocantins</option>
+    </select>
+    </div>
+    </div>
+    </div>
+
+    <!-- Formulário de Pagamento -->
+    <div class="payment-form">
+    <h3>Forma de Pagamento</h3>
+    <div class="payment-methods">
+    <div class="payment-option" onclick="selectPaymentMethod('pix')">
+    <input type="radio" name="payment" id="pix" value="pix">
+    <label for="pix">PIX</label>
+    </div>
+    <div class="payment-option" onclick="selectPaymentMethod('credit')">
+    <input type="radio" name="payment" id="credit" value="credit">
+    <label for="credit">Cartão de Crédito</label>
+    </div>
+    <div class="payment-option" onclick="selectPaymentMethod('debit')">
+    <input type="radio" name="payment" id="debit" value="debit">
+    <label for="debit">Cartão de Débito</label>
+    </div>
+    </div>
+
+    <!-- Opções de parcelamento -->
+    <div class="installments-option" id="installmentsOption" style="display: none;">
+    <label for="installments">Parcelamento</label>
+    <select id="installments" class="installments-select">
+    <option value="1">1x de R$ <span id="installmentValue1">0,00</span> (sem juros)</option>
+    <option value="2">2x de R$ <span id="installmentValue2">0,00</span> (sem juros)</option>
+    <option value="3">3x de R$ <span id="installmentValue3">0,00</span> (sem juros)</option>
+    <option value="4">4x de R$ <span id="installmentValue4">0,00</span> (sem juros)</option>
+    <option value="5">5x de R$ <span id="installmentValue5">0,00</span> (sem juros)</option>
+    <option value="6">6x de R$ <span id="installmentValue6">0,00</span> (sem juros)</option>
+    <option value="7">7x de R$ <span id="installmentValue7">0,00</span> (sem juros)</option>
+    <option value="8">8x de R$ <span id="installmentValue8">0,00</span> (sem juros)</option>
+    <option value="9">9x de R$ <span id="installmentValue9">0,00</span> (sem juros)</option>
+    <option value="10">10x de R$ <span id="installmentValue10">0,00</span> (sem juros)</option>
+    <option value="11">11x de R$ <span id="installmentValue11">0,00</span> (sem juros)</option>
+    <option value="12">12x de R$ <span id="installmentValue12">0,00</span> (sem juros)</option>
+    </select>
+    </div>
+    </div>
+    </div>
+
+    <div class="cart-summary">
+    <h3>Resumo do Pedido</h3>
+    <div class="cart-summary-line">
+    <span>Subtotal</span>
+    <span id="cartSubtotal">R$ 0,00</span>
+    </div>
+    <div class="cart-summary-line">
+    <span>Frete</span>
+    <span id="cartShipping">A calcular</span>
+    </div>
+    <div class="cart-summary-line total">
+    <span>Total</span>
+    <span id="cartTotal">R$ 0,00</span>
+    </div>
+    <button class="btn-primary" onclick="finalizePurchase()">
+    Finalizar Compra
+    <i class="fas fa-arrow-right"></i>
+    </button>
+    </div>
+    </div>
+    </section>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-inner">
+    <div>
+    <div class="footer-logo-title">Meu Papel</div>
+    <p>
+    Produtos terapêuticos cuidadosamente selecionados para auxiliar no
+    desenvolvimento infantil, com foco em inclusão, ludicidade e
+    eficiência terapêutica.
+    </p>
+    </div>
+    <div class="footer-links">
+    <h4>Links rápidos</h4>
+    <ul>
+    <li><a onclick="navigateTo('inicio')">Início</a></li>
+    <li><a onclick="navigateTo('produtos')">Produtos</a></li>
+    <li><a onclick="navigateTo('sobre')">Sobre nós</a></li>
+    <li><a onclick="navigateTo('contato')">Contato</a></li>
+    </ul>
+    </div>
+    </div>
+    <div class="footer-bottom">
+    © <span id="year"></span> Meu Papel. Todos os direitos reservados.
+    </div>
+  </footer>
+
+  <!-- WHATSAPP BUTTON -->
+  <a href="https://wa.me/55119999?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20os%20produtos%20terapêuticos." target="_blank" class="whatsapp-btn" aria-label="Falar no WhatsApp">
+    <div class="whatsapp-tooltip">Falar com especialista</div>
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+    // Atualiza ano no footer
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Sistema de navegação entre páginas
+    function navigateTo(page) {
+    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+    document.getElementById('page-' + page).classList.add('active');
+    window.scrollTo(0, 0);
+
+    // Fecha menu mobile se estiver aberto
+    const navMobile = document.getElementById("navMobile");
+    if (navMobile) {
+    navMobile.classList.remove("open");
+    }
+
+    // Filtra itens da galeria
+    if (page === 'galeria') {
+    setupGalleryFilter();
+    }
+    }
+
+    // Menu mobile
+    const navToggle = document.getElementById("navToggle");
+    const navMobile = document.getElementById("navMobile");
+
+    if (navToggle && navMobile) {
+    navToggle.addEventListener("click", () => {
+    navMobile.classList.toggle("open");
+    });
+    }
+
+    // Sistema de carrinho
+    let cart = [];
+
+    // Dados dos produtos com temas fictícios
+    const products = {
+    1: { 
+    name: "Kit Sensorial Completo", 
+    price: 289.90, 
+    img: "https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?w=800&q=80",
+    themes: [
+    { id: "floresta", name: "Floresta Mágica", price: 289.90 },
+    { id: "oceano", name: "Oceano Encantado", price: 299.90 },
+    { id: "espaco", name: "Espaço Cósmico", price: 309.90 }
+    ]
+    },
+    2: { 
+    name: "Bola Terapêutica Premium", 
+    price: 159.90, 
+    img: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&q=80",
+    themes: [
+    { id: "arcoiris", name: "Arco-Íris", price: 159.90 },
+    { id: "estrelas", name: "Estrelas", price: 169.90 },
+    { id: "animais", name: "Animais da Selva", price: 179.90 }
+    ]
+    },
+    3: { 
+    name: "Quebra-Cabeça Cognitivo 3D", 
+    price: 124.90, 
+    img: "https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=800&q=80",
+    themes: [
+    { id: "transporte", name: "Meios de Transporte", price: 124.90 },
+    { id: "profissoes", name: "Profissões", price: 134.90 },
+    { id: "animaisfazenda", name: "Animais da Fazenda", price: 144.90 }
+    ]
+    },
+    4: { 
+    name: "Tapete Interativo Musical", 
+    price: 349.90, 
+    img: "https://images.unsplash.com/photo-1566454544949-8be7afc0e455?w=800&q=80",
+    themes: [
+    { id: "instrumentos", name: "Instrumentos Musicais", price: 349.90 },
+    { id: "notas", name: "Notas Musicais", price: 359.90 },
+    { id: "animaismusicais", name: "Animais Musicais", price: 369.90 }
+    ]
+    },
+    5: { 
+    name: "Blocos de Equilíbrio", 
+    price: 199.90, 
+    img: "https://images.unsplash.com/photo-1560185893-a55cbc8c57e8?w=800&q=80",
+    themes: [
+    { id: "numeros", name: "Números e Cores", price: 199.90 },
+    { id: "letras", name: "Letras do Alfabeto", price: 209.90 },
+    { id: "formas", name: "Formas Geométricas", price: 219.90 }
+    ]
+    },
+    6: { 
+    name: "Kit Motricidade Fina", 
+    price: 179.90, 
+    img: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80",
+    themes: [
+    { id: "animaiscasa", name: "Animais de Estimação", price: 179.90 },
+    { id: "frutas", name: "Frutas e Vegetais", price: 189.90 },
+    { id: "veiculos", name: "Veículos", price: 199.90 }
+    ]
+    }
+    };
+
+    // Função para abrir o modal de seleção de temas
+    function openThemeModal(productId, event) {
+    event.stopPropagation();
+    
+    const product = products[productId];
+    if (!product) return;
+    
+    // Cria o modal de seleção de temas
+    let modalHTML = `
+    <div class="theme-modal-overlay" id="themeModalOverlay">
+    <div class="theme-modal">
+    <div class="theme-modal-header">
+    <h3>Escolha os temas para ${product.name}</h3>
+    <span class="theme-modal-close" onclick="closeThemeModal()">×</span>
+    </div>
+    <div class="theme-modal-body">
+    <div class="theme-options">
+    `;
+    
+    // Adiciona opções de temas
+    product.themes.forEach(theme => {
+    modalHTML += `
+    <div class="theme-option">
+    <div class="theme-info">
+    <h4>${theme.name}</h4>
+    <p>R$ ${theme.price.toFixed(2).replace('.', ',')}</p>
+    </div>
+    <div class="theme-qty">
+    <button class="qty-btn" onclick="updateThemeQty('${theme.id}', -1)">-</button>
+    <input type="number" id="qty-${theme.id}" class="qty-input" value="0" min="0">
+    <button class="qty-btn" onclick="updateThemeQty('${theme.id}', 1)">+</button>
+    </div>
+    </div>
+    `;
+    });
+    
+    modalHTML += `
+    </div>
+    <button class="btn-primary" onclick="addToCartWithThemes(${productId})">Adicionar ao Carrinho</button>
+    </div>
+    </div>
+    </div>
+    `;
+    
+    // Adiciona o modal ao body
+    document.body.insertAdjacentHTML('beforeend', modalHTML);
+    }
+
+    // Função para atualizar a quantidade de um tema
+    function updateThemeQty(themeId, change) {
+    const input = document.getElementById(`qty-${themeId}`);
+    if (input) {
+    let value = parseInt(input.value) || 0;
+    value += change;
+    if (value < 0) value = 0;
+    input.value = value;
+    }
+    }
+
+    // Função para fechar o modal de temas
+    function closeThemeModal() {
+    const modal = document.getElementById('themeModalOverlay');
+    if (modal) {
+    modal.remove();
+    }
+    }
+
+    // Função para adicionar ao carrinho com temas selecionados
+    function addToCartWithThemes(productId) {
+    const product = products[productId];
+    if (!product) return;
+    
+    let hasSelection = false;
+    
+    // Verifica os temas selecionados
+    product.themes.forEach(theme => {
+    const input = document.getElementById(`qty-${theme.id}`);
+    if (input) {
+    const qty = parseInt(input.value) || 0;
+    if (qty > 0) {
+    hasSelection = true;
+    // Adiciona cada tema como um item separado no carrinho
+    for (let i = 0; i < qty; i++) {
+    cart.push({
+    id: productId,
+    themeId: theme.id,
+    themeName: theme.name,
+    price: theme.price
+    });
+    }
+    }
+    }
+    });
+    
+    if (!hasSelection) {
+    alert('Por favor, selecione pelo menos um tema.');
+    return;
+    }
+    
+    updateCartBadge();
+    closeThemeModal();
+    alert('Produto(s) adicionado(s) ao carrinho!');
+    }
+
+    function updateCartBadge() {
+    const totalItems = cart.reduce((sum, item) => sum + item.qty, 0);
+    document.getElementById('cartBadge').textContent = totalItems;
+    }
+
+    function removeFromCart(productId) {
+    cart = cart.filter(item => item.id !== productId);
+    updateCartBadge();
+    renderCart();
+    }
+
+    function updateQty(productId, change) {
+    const item = cart.find(item => item.id === productId);
+    if (item) {
+    item.qty += change;
+    if (item.qty <= 0) {
+    removeFromCart(productId);
+    } else {
+    updateCartBadge();
+    renderCart();
+    }
+    }
+    }
+
+    function renderCart() {
+    const cartEmpty = document.getElementById('cartEmpty');
+    const cartContent = document.getElementById('cartContent');
+    const cartItems = document.getElementById('cartItems');
+
+    if (cart.length === 0) {
+    cartEmpty.style.display = 'block';
+    cartContent.style.display = 'none';
+    return;
+    }
+
+    cartEmpty.style.display = 'none';
+    cartContent.style.display = 'grid';
+
+    let html = '';
+    let subtotal = 0;
+
+    cart.forEach(item => {
+    const product = products[item.id];
+    const itemTotal = product.price * item.qty;
+    subtotal += itemTotal;
+
+    html += `
+    <div class="cart-item">
+    <img src="${product.img}" alt="${product.name}" class="cart-item-img" />
+    <div class="cart-item-info">
+    <div class="cart-item-title">${product.name}</div>
+    <div class="cart-item-price">R$ ${product.price.toFixed(2).replace('.', ',')}</div>
+    <div class="cart-item-qty">
+    <button class="qty-btn" onclick="updateQty(${item.id}, -1)">-</button>
+    <span class="qty-value">${item.qty}</span>
+    <button class="qty-btn" onclick="updateQty(${item.id}, 1)">+</button>
+    </div>
+    </div>
+    <button class="cart-item-remove" onclick="removeFromCart(${item.id})">
+    <i class="fas fa-times"></i>
+    </button>
+    </div>
+    `;
+    });
+
+    cartItems.innerHTML = html;
+    document.getElementById('cartSubtotal').textContent = `R$ ${subtotal.toFixed(2).replace('.', ',')}`;
+    document.getElementById('cartTotal').textContent = `R$ ${subtotal.toFixed(2).replace('.', ',')}`;
+    }
+
+    // Função para finalizar compra
+    function finalizePurchase() {
+    // Aqui você pode adicionar a lógica para integração com Mercado Pago
+    alert('Redirecionando para o Mercado Pago...');
+    // Exemplo de integração fictícia:
+    // window.location.href = 'https://www.mercadopago.com.br/checkout/v1/redirect?pref_id=YOUR_PREFERENCE_ID';
+    }
+
+    // Função para selecionar método de pagamento
+    function selectPaymentMethod(method) {
+    // Remover seleção de todos os métodos
+    document.querySelectorAll('.payment-option').forEach(option => {
+    option.classList.remove('selected');
+    });
+
+    // Adicionar seleção ao método escolhido
+    event.currentTarget.classList.add('selected');
+
+    // Mostrar opções de parcelamento apenas para cartão de crédito
+    const installmentsOption = document.getElementById('installmentsOption');
+    if (method === 'credit') {
+    installmentsOption.style.display = 'block';
+    } else {
+    installmentsOption.style.display = 'none';
+    }
+
+    // Atualizar valores de parcelamento
+    updateInstallmentValues();
+    }
+
+    // Função para atualizar valores de parcelamento
+    function updateInstallmentValues() {
+    const total = cart.reduce((sum, item) => sum + (products[item.id].price * item.qty), 0);
+    for (let i = 1; i <= 12; i++) {
+    const value = total / i;
+    document.getElementById(`installmentValue${i}`).textContent = value.toFixed(2).replace('.', ',');
+    }
+    }
+
+    // Adiciona evento de clique nos cards de produto
+    document.addEventListener('DOMContentLoaded', () => {
+    document.querySelectorAll('.product-card').forEach(card => {
+    card.addEventListener('click', (e) => {
+    if (!e.target.closest('.product-cta')) {
+    navigateTo('produtos');
+    }
+    });
+    });
+
+    // Renderiza carrinho ao navegar para página
+    const originalNavigateTo = navigateTo;
+    navigateTo = function(page) {
+    originalNavigateTo(page);
+    if (page === 'carrinho') {
+    renderCart();
+    }
+    };
+
+    // Configuração da galeria modal
+    setupGalleryModal();
+    setupGalleryFilter();
+    });
+
+    // Formulário de contato com newsletter
+    const contactForm = document.getElementById("contactForm");
+    if (contactForm) {
+    contactForm.addEventListener("submit", (e) => {
+    e.preventDefault();
+
+    const formData = {
+    nome: document.getElementById('nome').value,
+    email: document.getElementById('email').value,
+    mensagem: document.getElementById('mensagem').value,
+    newsletter: document.getElementById('newsletter').checked
+    };
+
+    // Aqui você integraria com seu backend/serviço de email
+    console.log('Dados do formulário:', formData);
+
+    if (formData.newsletter) {
+    // Integração com serviço de email marketing (ex: Mailchimp, SendGrid, etc)
+    console.log('Usuário optou por receber newsletter');
+    }
+
+    alert("Mensagem enviada! Entraremos em contato em breve.");
+    contactForm.reset();
+    });
+    }
+
+    // Dados das imagens para cada produto (3 imagens por produto)
+    const productImages = {
+    1: [
+    { src: "https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?w=800&q=80", alt: "Kit Sensorial Completo - Vista 1" },
+    { src: "https://images.unsplash.com/photo-1593118247619-e2d6f056869e?w=800&q=80", alt: "Kit Sensorial Completo - Vista 2" },
+    { src: "https://images.unsplash.com/photo-1591287559440-06d2581598a0?w=800&q=80", alt: "Kit Sensorial Completo - Vista 3" }
+    ],
+    2: [
+    { src: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&q=80", alt: "Bola Terapêutica Premium - Vista 1" },
+    { src: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&q=80", alt: "Bola Terapêutica Premium - Vista 2" },
+    { src: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&q=80", alt: "Bola Terapêutica Premium - Vista 3" }
+    ],
+    3: [
+    { src: "https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=800&q=80", alt: "Quebra-Cabeça Cognitivo 3D - Vista 1" },
+    { src: "https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=800&q=80", alt: "Quebra-Cabeça Cognitivo 3D - Vista 2" },
+    { src: "https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=800&q=80", alt: "Quebra-Cabeça Cognitivo 3D - Vista 3" }
+    ],
+    4: [
+    { src: "https://images.unsplash.com/photo-1566454544949-8be7afc0e455?w=800&q=80", alt: "Tapete Interativo Musical - Vista 1" },
+    { src: "https://images.unsplash.com/photo-1566454544949-8be7afc0e455?w=800&q=80", alt: "Tapete Interativo Musical - Vista 2" },
+    { src: "https://images.unsplash.com/photo-1566454544949-8be7afc0e455?w=800&q=80", alt: "Tapete Interativo Musical - Vista 3" }
+    ],
+    5: [
+    { src: "https://images.unsplash.com/photo-1560185893-a55cbc8c57e8?w=800&q=80", alt: "Blocos de Equilíbrio - Vista 1" },
+    { src: "https://images.unsplash.com/photo-1560185893-a55cbc8c57e8?w=800&q=80", alt: "Blocos de Equilíbrio - Vista 2" },
+    { src: "https://images.unsplash.com/photo-1560185893-a55cbc8c57e8?w=800&q=80", alt: "Blocos de Equilíbrio - Vista 3" }
+    ],
+    6: [
+    { src: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80", alt: "Kit Motricidade Fina - Vista 1" },
+    { src: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80", alt: "Kit Motricidade Fina - Vista 2" },
+    { src: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80", alt: "Kit Motricidade Fina - Vista 3" }
+    ]
+    };
+
+    // Estado do carrossel
+    let currentProduct = null;
+    let currentIndex = 0;
+
+    // Função para abrir o modal da galeria
+    function openGalleryModal(productId) {
+    currentProduct = productId;
+    currentIndex = 0;
+
+    const product = products[productId];
+    const images = productImages[productId];
+
+    // Atualiza informações do modal
+    document.getElementById('modalTitle').textContent = product.name;
+    document.getElementById('modalDesc').textContent = product.desc || '';
+    document.getElementById('modalCta').textContent = "Comprar " + product.name;
+    document.getElementById('modalCta').onclick = function() {
+    closeGalleryModal();
+    navigateTo('produtos');
+    // Rolando até o produto específico
+    setTimeout(() => {
+    const productCard = document.querySelector(`.product-card[data-product-id="${productId}"]`);
+    if (productCard) {
+    productCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    productCard.style.transform = 'scale(1.02)';
+    productCard.style.boxShadow = '0 25px 60px rgba(41, 51, 125, 0.25)';
+    setTimeout(() => {
+    productCard.style.transform = '';
+    productCard.style.boxShadow = '';
+    }, 2000);
+    }
+    }, 300);
+    };
+
+    // Preenche o carrossel com as imagens
+    const carousel = document.getElementById('carousel');
+    const indicators = document.getElementById('carouselIndicators');
+
+    carousel.innerHTML = '';
+    indicators.innerHTML = '';
+
+    images.forEach((image, index) => {
+    // Cria item do carrossel
+    const carouselItem = document.createElement('div');
+    carouselItem.className = 'carousel-item';
+    carouselItem.innerHTML = `<img src="${image.src}" alt="${image.alt}">`;
+    carousel.appendChild(carouselItem);
+
+    // Cria indicador
+    const indicator = document.createElement('div');
+    indicator.className = `indicator ${index === 0 ? 'active' : ''}`;
+    indicator.dataset.index = index;
+    indicator.addEventListener('click', () => goToSlide(index));
+    indicators.appendChild(indicator);
+    });
+
+    // Mostra o modal
+    document.getElementById('galleryModal').classList.add('active');
+    updateCarousel();
+    }
+
+    // Função para fechar o modal da galeria
+    function closeGalleryModal() {
+    document.getElementById('galleryModal').classList.remove('active');
+    }
+
+    // Função para atualizar a posição do carrossel
+    function updateCarousel() {
+    const carousel = document.getElementById('carousel');
+    const indicators = document.querySelectorAll('.indicator');
+
+    // Move o carrossel para a posição correta
+    carousel.style.transform = `translateX(-${currentIndex * 100}%)`;
+
+    // Atualiza indicadores ativos
+    indicators.forEach((indicator, index) => {
+    if (index === currentIndex) {
+    indicator.classList.add('active');
+    } else {
+    indicator.classList.remove('active');
+    }
+    });
+    }
+
+    // Função para ir para um slide específico
+    function goToSlide(index) {
+    if (currentProduct) {
+    currentIndex = index;
+    updateCarousel();
+    }
+    }
+
+    // Função para ir para o slide anterior
+    function prevSlide() {
+    if (currentProduct) {
+    const images = productImages[currentProduct];
+    currentIndex = (currentIndex - 1 + images.length) % images.length;
+    updateCarousel();
+    }
+    }
+
+    // Função para ir para o próximo slide
+    function nextSlide() {
+    if (currentProduct) {
+    const images = productImages[currentProduct];
+    currentIndex = (currentIndex + 1) % images.length;
+    updateCarousel();
+    }
+    }
+
+    // Adiciona eventos aos botões de navegação
+    document.getElementById('prevBtn').addEventListener('click', prevSlide);
+    document.getElementById('nextBtn').addEventListener('click', nextSlide);
+    document.getElementById('closeModal').addEventListener('click', closeGalleryModal);
+
+    // Fecha o modal ao clicar fora do conteúdo
+    document.getElementById('galleryModal').addEventListener('click', function(e) {
+    if (e.target === this) {
+    closeGalleryModal();
+    }
+    });
+
+    // Configuração dos filtros da galeria
+    function setupGalleryFilter() {
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const galleryItems = document.querySelectorAll('.gallery-item');
+
+    filterBtns.forEach(btn => {
+    btn.addEventListener('click', function() {
+    // Remove classe ativa de todos os botões
+    filterBtns.forEach(b => b.classList.remove('active'));
+
+    // Adiciona classe ativa ao botão clicado
+    this.classList.add('active');
+
+    const filter = this.getAttribute('data-filter');
+
+    // Filtra os itens da galeria
+    galleryItems.forEach(item => {
+    if (filter === 'all' || item.getAttribute('data-category') === filter) {
+    item.style.display = 'block';
+    } else {
+    item.style.display = 'none';
+    }
+    });
+    });
+    });
+    }
+  </script>
+</body>
+</html>
